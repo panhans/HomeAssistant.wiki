@@ -1,18 +1,3 @@
-# Table of Contents
-1. [Base configuration](#1-Base-configuration)
-2. [Heating Possibilites](#2-Heating-Possibilites)<br/>
-  2.2 [Scheduler based heating](#22-Scheduler-based-heating)<br/>
-    2.2.1 [Fully time/scheduler based](#221-Fully-timescheduler-based)<br/>
-    2.2.2 [Scheduler combined with persons](#222-Scheduler-combined-with-persons)<br/>
-  2.3 [Presence based heating](#23-Presence-based-heating) <br/>
-  2.3.1 [Fully presence based](#231-Fully-presence-based)<br/>
-  2.3.2 [Presence combined with persons](#232-Presence-combined-with-persons)
-3. [Combination Overview](#3-Combination-Overview)
-4. [Example Configuration](#4-Example-Configuration)
-
-
-
-
 ## 1. Base configuration
 
 For a minimal configuration setup your valves and your prefered temperature. That means the *comfort temperature* and the *minimum temperature*.
@@ -114,6 +99,6 @@ I need another scheduler to define the time window when the presence detection s
 
 Let's put the scheduler in our configuration.
 
-<img width="300" alt="presence_with_scheduler" src="https://github.com/panhans/HomeAssistant/assets/4427249/1b2fe96a-bc65-495b-a05c-33588b914a42">
+<img width="1037" alt="presence_with_scheduler" src="https://github.com/panhans/HomeAssistant/assets/4427249/49db24b0-bc11-4292-abe3-17ec0ab5510b">
 
 This configuration makes heating the room from 7 am - 4 pm if I am home. And after 4 pm if I am in the room based on presence. If I turn it off, my heating will also be turned down.
