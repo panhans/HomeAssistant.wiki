@@ -17,12 +17,12 @@
 
 For a minimal configuration setup your valves and your prefered temperature. That means the *comfort temperature* and the *minimum temperature*.
 
-![Valves](images/valves.png "Valves")
+<img width="1034" alt="valves" src="https://github.com/panhans/HomeAssistant/assets/4427249/45946eae-7262-4777-a755-7965e0e38ff9">
+
 
 The *comfort temperature* will be set if the conditions you can set up match. Otherwise the *minimum temperature* will be set.
 
-
-![Temperatures](images/temps.png "Temperatures")
+<img width="1037" alt="temps" src="https://github.com/panhans/HomeAssistant/assets/4427249/947aa8e2-bb18-4f8e-85c9-1fa0117d1113">
 
 >**Note**: with this configuration, heating is not possible. It's just a base setup.<br/>
 For some features, you need to provide a comfort temperature *input_number* entity.
@@ -37,7 +37,7 @@ There are three different approaches to setup your intelligent heating plan and 
 You can configure your heating automation simply by persons who are at home. If you use the companion app it's easy to track persons devices (Android Phones / iPhones) or just map a network device to a certain person.<br/>
 So just define at least one person for the automation. This should be the person who's living in the room.<br/>
 
-![Persons](images/persons.png "Persons")
+<img width="1037" alt="persons" src="https://github.com/panhans/HomeAssistant/assets/4427249/b919469d-825d-4078-8c00-3a714ac14fe2">
 
 Now your automation works person based. If the person is home *comfort temperature* will be set.
 
@@ -49,11 +49,11 @@ You can define schedulers in home assistants helper section.
 
 The schedulers work like plans for your heating. 
 
-![Scheduler](images/scheduler.png "Scheduler")
+<img width="1035" alt="scheduler" src="https://github.com/panhans/HomeAssistant/assets/4427249/7fb82214-1d4d-40af-a294-4491401baa8b">
 
 You also can set up a 2nd scheduler for holidays which can be switched by an *input_boolean* or a *boolean sensor*.
 
-![Holiday](images/holiday.png "Holiday")
+<img width="1036" alt="holiday" src="https://github.com/panhans/HomeAssistant/assets/4427249/be729180-9de0-4b64-9300-0e1b483910ce">
 
 #### 2.2.1 Fully time/scheduler based
 If you want to use it fully time based just leave the person section empty.
@@ -90,30 +90,30 @@ If you want you can also define time windows where presence detection shall be a
 # 4. Example Configuration
 Let's say I am the only one who's living in a specific room. So I set up the automation and defined myself as person.<br/>
 
-![Persons](images/persons.png "Persons")
+<img width="1037" alt="persons" src="https://github.com/panhans/HomeAssistant/assets/4427249/35637207-78d0-459e-826a-0a379c534ace">
 
 I want the room to be heated in the morning and afternoon and the whole day on weekends. Let's define a scheduler for that room.
 
-<img src="images/heating_scheduler.png" width="300"/>
+<img width="300" alt="heating_scheduler" src="https://github.com/panhans/HomeAssistant/assets/4427249/3909ddf7-1942-4955-a5a0-bf248ce89a09">
 
 Now my automation sets the thermostats to *comfort temperature* if the scheduler is *on* and I am *home*. Nice!<br/>
 <br/>
 But wait: Heating is only configured till 4 pm. There are some days I stay awake and do some work or watch TV but I don't want to heat stupidly to 12 pm o'clock.<br/>
 Let's add a presence sensor for this case. I know, if I am in that room I always have my lights on in the evening. So I take my grouped lights or at least one light and create a fake presence sensor, a template-based sensor in the helper section.<br/>
 
-<img src="images/presence_sensor.png" width="300"/>
+<img width="300" alt="presence_sensor" src="https://github.com/panhans/HomeAssistant/assets/4427249/5fed344d-d2d8-4811-8a51-7b4e69ac7d06">
 
 Let's put this sensor into my configuration.
 
-![Presence setup](images/presence.png "Presence setup")
+<img width="1029" alt="presence" src="https://github.com/panhans/HomeAssistant/assets/4427249/a4f2b093-971c-41d5-93a1-6a9b1af382f4">
 
 Now I want the presence sensor only to get in the game after 4 pm.<br/>
 I need another scheduler to define the time window when the presence detection shall be active.
 
-<img src="images/presence_scheduler.png" width="300"/>
+<img width="300" alt="presence_scheduler" src="https://github.com/panhans/HomeAssistant/assets/4427249/40561869-3886-4718-9c81-2be37aa2cb7c">
 
 Let's put the scheduler in our configuration.
 
-![Presence scheduler](images/presence_with_scheduler.png "Presence scheduler")
+<img width="300" alt="presence_with_scheduler" src="https://github.com/panhans/HomeAssistant/assets/4427249/1b2fe96a-bc65-495b-a05c-33588b914a42">
 
 This configuration makes heating the room from 7 am - 4 pm if I am home. And after 4 pm if I am in the room based on presence. If I turn it off, my heating will also be turned down.
